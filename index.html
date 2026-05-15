@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Student Registration Form</h1>
+    <form id="registrationForm" novalidate>
+      <div class="grid">
+        <div class="field">
+          <label>Full Name</label>
+          <input type="text" id="fullName" />
+          <small class="error" id="fullNameError"></small>
+        </div>
+
+        <div class="field">
+          <label>Email Address</label>
+          <input type="email" id="email" />
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="field">
+          <label>Password</label>
+          <input type="password" id="password" />
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <div class="field">
+          <label>Confirm Password</label>
+          <input type="password" id="confirmPassword" />
+          <small class="error" id="confirmPasswordError"></small>
+        </div>
+
+        <div class="field">
+          <label>Phone Number</label>
+          <input type="tel" id="phone" />
+          <small class="error" id="phoneError"></small>
+        </div>
+
+        <div class="field">
+          <label>Gender</label>
+          <select id="gender">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+          <small class="error" id="genderError"></small>
+        </div>
+
+        <div class="field">
+          <label>Course Selection</label>
+          <select id="course">
+            <option value="">Select Course</option>
+            <option>Web Development</option>
+            <option>Graphic Design</option>
+            <option>Data Science</option>
+            <option>Cyber Security</option>
+          </select>
+          <small class="error" id="courseError"></small>
+        </div>
+
+        <div class="field">
+          <label>Hobbies</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="hobbies" value="Reading"> Reading</label>
+            <label><input type="checkbox" name="hobbies" value="Sports"> Sports</label>
+            <label><input type="checkbox" name="hobbies" value="Coding"> Coding</label>
+            <label><input type="checkbox" name="hobbies" value="Music"> Music</label>
+          </div>
+          <small class="error" id="hobbiesError"></small>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Message / About Yourself</label>
+        <textarea id="message" rows="4"></textarea>
+        <small class="error" id="messageError"></small>
+      </div>
+
+      <button type="submit">Register Student</button>
+    </form>
+
+    <section class="submissions">
+      <h2>Submitted Students</h2>
+      <div id="submittedData"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
